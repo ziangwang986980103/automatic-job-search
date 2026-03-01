@@ -1,0 +1,110 @@
+{
+  "work_authorization_required": [
+    "must be authorized to work in the (U\\.?S\\.?|United States)",
+    "requires? (U\\.?S\\.?|United States) work authorization",
+    "authorized to work in (U\\.?S\\.?|United States) required",
+    "must be legally authorized to work",
+    "valid (U\\.?S\\.?|US) work authorization",
+    "(U\\.?S\\.?|United States) citi[zs]enship required",
+    "must be (a )?(U\\.?S\\.?|United States) citi[zs]en",
+    "(active |current )?security clearance required",
+    "ability to obtain (a )?security clearance",
+    "(not|no|unable to) (provide |offer )?sponsor(ship)?",
+    "will not sponsor",
+    "will not support sponsorship",
+    "cannot sponsor",
+    "does not sponsor",
+    "no visa sponsor(ship)?",
+    "sponsorship (is )?not available",
+    "must be a (U\\.?S\\.?|US) (P|p)erson",
+    "rehire only",
+    "u.s. citizens",
+    "no visa sponsorship"
+  ],
+  "experience_levels": {
+    "junior": {
+      "acceptable": [
+        "(0|1)(-|\u2013|to |or )\\d+ years?",
+        "0-\\d+ years?",
+        "1-\\d+ years?",
+        "entry( |-)level",
+        "new grad",
+        "recent grad",
+        "no experience required",
+        "junior"
+      ],
+      "excessive": [
+        "(2|3|4|5|6|7|8|9|10)\\+? years?( of)? experiences?",
+        "(2|3|4|5|6|7|8|9|10)\\+? years?( of)? (experience|exp)",
+        "(2|3|4|5|6|7|8|9|10)\\+? years?'? (experience|exp)",
+        "(2|3|4|5|6|7|8|9|10) to \\d+ years?( of)? (experience|exp)",
+        "(2|3|4|5|6|7|8|9|10)(-|\u2013| to )\\d+ years?'? (experience|exp)",
+        "(2|3|4|5|6|7|8|9|10)(-|\u2013| to )\\d+ years? (in )?(\\w+ )?experience",
+        "(two|three|four|five|six|seven|eight|nine|ten)\\+? years?( of)? experience",
+        "minimum (of )?(2|3|4|5|6|7|8|9|10) years",
+        "at least (2|3|4|5|6|7|8|9|10) years",
+        "at least (2|3|4|5|6|7|8|9|10) years? (\\w+ )?experience",
+        "(2|3|4|5|6|7|8|9|10) or more years? (of )?(\\w+ )?experience(s)?",
+        "(2|3|4|5|6|7|8|9|10)\\+? years? .+ experience",
+        "(2|3|4|5|6|7|8|9|10)\\+? years? minimum",
+        "(2|3|4|5|6|7|8|9|10)\\+? years? of \\w+ experience",
+        "senior (level )?position",
+        "senior (software |data |project |product )?engineer",
+        "senior (software |data |project |product )?developer",
+        "senior (level )?(role|position)",
+        "lead (engineer|developer|position)",
+        "staff (engineer|developer)",
+        "principal (engineer|developer)",
+        "manager with \\d+ years",
+        "director (level|position)"
+      ]
+    },
+    "mid": {
+      "acceptable": [
+        "(0|1|2|3|4|5)(-|\u2013| to )\\d+ years?",
+        "(2|3|4|5) years?( of)? (experience|exp)",
+        "(2|3|4|5)\\+? years?'? (experience|exp)",
+        "(two|three|four|five) years?( of)? experience",
+        "minimum (of )?(2|3|4|5) years",
+        "at least (2|3|4|5) years",
+        "mid(-| )level",
+        "intermediate",
+        "entry( |-)level",
+        "new grad",
+        "junior"
+      ],
+      "excessive": [
+        "(6|7|8|9|10)\\+? years?( of)? experiences?",
+        "(6|7|8|9|10)\\+? years?( of)? (experience|exp)",
+        "(6|7|8|9|10)\\+? years?'? (experience|exp)",
+        "(6|7|8|9|10) to \\d+ years?( of)? (experience|exp)",
+        "(6|7|8|9|10)(-|\u2013| to )\\d+ years?'? (experience|exp)",
+        "(six|seven|eight|nine|ten)\\+? years?( of)? experience",
+        "minimum (of )?(6|7|8|9|10) years",
+        "at least (6|7|8|9|10) years",
+        "(6|7|8|9|10) or more years? (of )?(\\w+ )?experience(s)?",
+        "(6|7|8|9|10)\\+? years? minimum",
+        "principal (engineer|developer)",
+        "director (level|position)"
+      ]
+    },
+    "senior": {
+      "acceptable": [
+        "(5|6|7|8|9|10)\\+? years?( of)? (experience|exp)",
+        "(5|6|7|8|9|10)(-|\u2013| to )\\d+ years?( of)? (experience|exp)",
+        "(five|six|seven|eight|nine|ten)\\+? years?( of)? experience",
+        "senior",
+        "lead (engineer|developer|position)",
+        "staff (engineer|developer)",
+        "principal (engineer|developer)",
+        "manager with \\d+ years",
+        "director (level|position)",
+        "mid(-| )level",
+        "entry( |-)level",
+        "junior",
+        "new grad"
+      ],
+      "excessive": []
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 show flask)",
+      "Bash(pip3 show fastapi)",
+      "Bash(/Users/ziangwangsmac/Desktop/job_helper/venv/bin/pip list)",
+      "Bash(python3 -c \"import http.server; print\\(''http.server available''\\)\")",
+      "Bash(python3 -c \"import asyncio; print\\(''asyncio available''\\)\")",
+      "Bash(python3 -c \"import subprocess; print\\(''subprocess available''\\)\")",
+      "Bash(python3 -c \"import threading; print\\(''threading available''\\)\")",
+      "Bash(/Users/ziangwangsmac/Desktop/job_helper/venv/bin/python3 -c \"import http.server, threading, subprocess, queue, json, os, sys; print\\(''all stdlib modules available in venv python''\\)\")",
+      "Bash(# Check if there''s a .env file or any env config ls -la /Users/ziangwangsmac/Desktop/job_helper/ && ls -la /Users/ziangwangsmac/Desktop/job_helper/.browser_profile)",
+      "Bash(curl -sL \"https://unpkg.com/htm@3/dist/htm.js\")",
+      "Bash(curl -sI \"https://unpkg.com/htm@3/dist/htm.js\")"
+    ]
+  }
+}
